@@ -25,6 +25,33 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
+        name="bai3"
+        options={{
+          title: "Bài 3",
+          tabBarIcon: ({ color }) => (
+            <Ionicons name="grid" size={24} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="bai4"
+        options={{
+          title: "Bài 4",
+          tabBarIcon: ({ color }) => (
+            <Ionicons name="heart" size={22} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="bai5"
+        options={{
+          title: "Bài 5",
+          tabBarIcon: ({ color }) => (
+            <Ionicons name="globe" size={22} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
         name="account"
         options={{
           title: "Tài khoản",

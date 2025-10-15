@@ -1,4 +1,5 @@
 import Counter from "@/components/Counter";
+import Random from "@/components/Random";
 import React from "react";
 import { StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -16,8 +17,9 @@ export default function HomeScreen() {
           Chọn một tab bên dưới để bắt đầu.
         </Text>
       </View> */}
-
+      {/* Bai 1 va 2 */}
       <Counter />
+      <Random />
     </SafeAreaView>
   );
 }

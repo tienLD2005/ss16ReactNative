@@ -19,7 +19,8 @@ const counterSlice = createSlice({
     },
   },
   // Hàm xử lý các tác vụ bất đồng bộ (cập nhật lại state -> Gọi API)
-  extraReducers(builder) {},
+  extraReducers(builder) { },
+
 });
 
 // Export các thông tin của counterSlice ra bên ngoài

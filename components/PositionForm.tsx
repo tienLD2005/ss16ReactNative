@@ -41,6 +41,7 @@ export default function PositionForm({
             onBlur={onBlur}
             onChangeText={onChange}
             value={value}
+            placeholderTextColor={"grey"}
             placeholder="Ví dụ: Lập trình viên"
             autoCapitalize="words"
           />
@@ -61,6 +62,8 @@ export default function PositionForm({
             onBlur={onBlur}
             onChangeText={onChange}
             value={value}
+            placeholderTextColor={"grey"}
+
             placeholder="Nhập mô tả chi tiết"
             multiline
           />
@@ -80,10 +83,12 @@ export default function PositionForm({
             <Picker selectedValue={value} onValueChange={onChange}>
               {PositionStatuses.map((status) => (
                 <Picker.Item
+
                   key={status}
                   label={
                     status === "ACTIVE" ? "Đang hoạt động" : "Không hoạt động"
                   }
+                  color="grey"
                   value={status}
                 />
               ))}
